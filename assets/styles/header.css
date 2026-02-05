@@ -1,0 +1,40 @@
+header {
+  position: sticky;
+  top: 0;
+  container-type: scroll-state;
+  container-name: sticky-scroll;
+  z-index: 99;
+}
+.header-wrapper {
+  display: flex;
+  color: rgb(20, 162, 20);
+  justify-content: space-between;
+  background-color: rgb(195, 195, 20);
+  padding: 24px 5vw;
+  backdrop-filter: blur(6px);
+  transition: background-color 150ms linear 0s;
+}
+.header-wrapper a{
+    color: white;
+    text-decoration: none;
+}
+.logo {
+  font-family: "Playwrite NZ Basic", cursive;
+  font-weight: 400;
+  font-size: larger;
+  scale: 1;
+  transform-origin: center left;
+  transition: scale 150ms ease-in-out 0s;
+}
+.logo-type,
+.flex {
+  transition: color 150ms linear 150ms;
+}
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.flex span {
+  height: fit-content;
+}

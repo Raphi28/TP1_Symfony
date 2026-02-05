@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Grainéo{% endblock %}
+
+{% block body %}
+
+<div class="hero" style="background-image: url('https://images.pexels.com/photos/11789292/pexels-photo-11789292.jpeg');">
+    <h1 class="section-header">Produits</h1>
+</div>
+<h2 class="title">Nos produits :</h2>
+
+<div class="cards-wrapper">
+    {% for produit in produits %}
+        <a href="{{path("app_produits_show", {'id': produit.id})}}">
+            <div class="card" style="background-image: url('{{ asset('images/' ~ produit.image) }}');">
+                <span class="card-price">{{ produit.prix }}€</span>
+                <span class="card-title">{{ produit.title }}</span>
+            </div>
+        </a>
+    {% endfor %}
+</div>
+{% endblock %}

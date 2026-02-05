@@ -1,0 +1,62 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Grainéo{% endblock %}
+
+{% block body %}
+
+<div class="hero" style="background-image: url('https://images.pexels.com/photos/1248132/pexels-photo-1248132.jpeg');">
+    <h1 class="section-header">Contact</h1>
+</div>
+
+<div class="container-form">
+    {{ form_start(form, { attr: { id: 'contact' } }) }}
+
+        <h3>Nous contacter</h3>
+        <h4>Veuillez renseigner les champs suivants :</h4>
+
+        <fieldset>
+            {{ form_widget(form.prenom, {
+                attr: { placeholder: 'Votre prénom', tabindex: 1 }
+            }) }}
+        </fieldset>
+
+        <fieldset>
+            {{ form_widget(form.nom, {
+                attr: { placeholder: 'Votre nom', tabindex: 2 }
+            }) }}
+        </fieldset>
+
+        <fieldset>
+            {{ form_widget(form.mail, {
+                attr: { placeholder: 'Votre adresse mail', tabindex: 3 }
+            }) }}
+        </fieldset>
+
+        <fieldset>
+            {{ form_widget(form.telephone, {
+                attr: { placeholder: 'Votre numéro de téléphone', tabindex: 4 }
+            }) }}
+        </fieldset>
+
+        <fieldset>
+            {{ form_widget(form.adresse, {
+                attr: { placeholder: 'Votre adresse', tabindex: 5 }
+            }) }}
+        </fieldset>
+
+        <fieldset>
+            {{ form_widget(form.message, {
+                attr: { placeholder: 'Votre message...', tabindex: 6 }
+            }) }}
+        </fieldset>
+
+        <fieldset>
+            <button type="submit" id="contact-submit">
+                Envoyer
+            </button>
+        </fieldset>
+
+    {{ form_end(form) }}
+</div>
+
+{% endblock %}

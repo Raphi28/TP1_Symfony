@@ -1,3 +1,45 @@
+@import "./header.css";
+@import "./footer.css";
+@import "./responsive.css";
+@import "./card_product.css";
+@import "./contact.css";
+@import "./about_us.css";
+
+
 body {
-    background-color: skyblue;
+    margin: 0;
+    padding: 0;
+    font-family: "Geist", sans-serif;
+}
+
+.title {
+    padding: 12px 5vw;
+}
+
+.section-header {
+    text-align: center;
+    margin: 0 auto;
+    padding: 40px 0;
+    font: 300 60px "Oswald", sans-serif;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+}
+
+p {
+    margin: 0 auto;
+    text-align: center;
+    max-width: 60%;
+    font-size: large;
+}
+
+.hero {
+  width: 100%;
+  min-height: 60vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
